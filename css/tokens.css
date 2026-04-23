@@ -82,12 +82,17 @@
   --space-32:  8rem;     /* 128px */
 
   /* ──────────────────────────────────────────────────────────── */
-  /*  LAYOUT                                                       */
+  /*  LAYOUT — fluid, mobile-first                                 */
   /* ──────────────────────────────────────────────────────────── */
   --container-max:       1200px;
-  --container-padding:   var(--space-6);
-  --section-padding-y:   var(--space-24);
-  --header-height:       72px;
+  --container-padding:   clamp(1rem, 4vw, 1.5rem);
+  --section-padding-y:   clamp(3.5rem, 8vw, 6rem);
+  --section-gap:         clamp(2.5rem, 6vw, 4rem);
+  --header-height:       64px;
+
+  @media (min-width: 900px) {
+    --header-height: 72px;
+  }
 
   /* ──────────────────────────────────────────────────────────── */
   /*  RADIUS                                                       */

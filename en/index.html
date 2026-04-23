@@ -52,7 +52,7 @@
   <link rel="stylesheet" href="../css/main.css">
 
   <!-- Preload hero image (LCP) -->
-  <link rel="preload" as="image" href="https://picsum.photos/800/1000?random=10" fetchpriority="high">
+  <link rel="preload" as="image" href="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&h=1000&fit=crop&auto=format&q=80" fetchpriority="high">
 
   <!-- ╔════════════════════════════════════════════╗ -->
   <!-- ║  JSON-LD — EDIT AGENT / BROKERAGE DATA     ║ -->
@@ -147,7 +147,7 @@
     <section class="hero" id="hero">
       <div class="container">
         <div class="hero__grid">
-          <div class="hero__content">
+          <div class="hero__content" data-reveal="left">
             <span class="hero__eyebrow">
               <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><path d="M12 2l3 7h7l-5.5 4 2 7-6.5-4.5L5.5 20l2-7L2 9h7z"/></svg>
               Top-rated Utah realtor
@@ -177,8 +177,8 @@
             </div>
           </div>
 
-          <div class="hero__media">
-            <img src="https://picsum.photos/800/1000?random=10" alt="Modern Salt Lake City home at golden hour" width="800" height="1000" fetchpriority="high" loading="eager" decoding="async">
+          <div class="hero__media" data-reveal="right" style="--reveal-delay:1">
+            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&h=1000&fit=crop&auto=format&q=80" alt="Modern Salt Lake City home at golden hour" width="800" height="1000" fetchpriority="high" loading="eager" decoding="async">
             <div class="hero__badge">
               <div class="hero__badge-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" width="22" height="22"><path d="M20 7L9 18l-5-5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -197,13 +197,13 @@
     <section class="section about" id="about">
       <div class="container">
         <div class="grid-2">
-          <div class="about__photo">
+          <div class="about__photo" data-reveal="left">
             <!-- ╔════════════════════════════════════════╗ -->
             <!-- ║  AGENT PHOTO — /images/agent/agent.jpg ║ -->
             <!-- ╚════════════════════════════════════════╝ -->
-            <img src="https://picsum.photos/600/750?random=20" alt="Portrait of Jane Doe, Realtor" width="600" height="750" loading="lazy" decoding="async">
+            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=600&h=750&fit=crop&auto=format&q=80" alt="Portrait of Jane Doe, Realtor" width="600" height="750" loading="lazy" decoding="async">
           </div>
-          <div class="about__bio">
+          <div class="about__bio" data-reveal="right">
             <span class="section-eyebrow">About Jane</span>
             <h2>A Salt Lake City realtor who listens first, sells second.</h2>
             <!-- ╔════════════════════════════════════════╗ -->
@@ -258,14 +258,14 @@
     <!-- ═══════════════════════ SERVICES ═══════════════════════ -->
     <section class="section services" id="services" style="background-color: var(--color-neutral-100);">
       <div class="container">
-        <div class="section-header">
+        <div class="section-header" data-reveal>
           <span class="section-eyebrow">How I help</span>
           <h2 class="section-title">Services built around your timeline</h2>
           <p class="section-subtitle">Whether you're buying, selling, investing, or relocating, I bring the same patient, data-driven approach to every client.</p>
         </div>
 
         <div class="grid-4">
-          <article class="service">
+          <article class="service" data-reveal>
             <div class="service__icon">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><path d="M3 11l9-8 9 8M5 10v10h14V10" stroke-width="2" stroke-linejoin="round"/><path d="M9 20v-6h6v6" stroke-width="2"/></svg>
             </div>
@@ -273,7 +273,7 @@
             <p class="service__desc">From pre-approval to keys, I line up inspections, negotiate offers, and keep the deal moving when things get tense.</p>
           </article>
 
-          <article class="service">
+          <article class="service" data-reveal>
             <div class="service__icon">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><path d="M20 12l-8 8-8-8 8-8 8 8z" stroke-width="2"/><circle cx="9" cy="9" r="1.5" fill="currentColor"/></svg>
             </div>
@@ -281,7 +281,7 @@
             <p class="service__desc">Staging recommendations, professional photography, targeted MLS exposure, and a pricing strategy grounded in comps.</p>
           </article>
 
-          <article class="service">
+          <article class="service" data-reveal>
             <div class="service__icon">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><path d="M3 17l6-6 4 4 7-7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 7h6v6" stroke-width="2" stroke-linecap="round"/></svg>
             </div>
@@ -289,7 +289,7 @@
             <p class="service__desc">Cashflow analysis, short-term rental viability, and off-market opportunities for buy-and-hold or flip strategies.</p>
           </article>
 
-          <article class="service">
+          <article class="service" data-reveal>
             <div class="service__icon">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke-width="2"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" stroke-width="2"/></svg>
             </div>
@@ -317,9 +317,9 @@
         <!-- ║  PROPERTIES — EDIT EACH CARD               ║ -->
         <!-- ╚════════════════════════════════════════════╝ -->
         <div class="grid-3">
-          <article class="property" itemscope itemtype="https://schema.org/Residence">
+          <article class="property" data-reveal itemscope itemtype="https://schema.org/Residence">
             <div class="property__media">
-              <img src="https://picsum.photos/800/600?random=1" alt="Modern two-story home with stone facade" width="800" height="600" loading="lazy" decoding="async" itemprop="image">
+              <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800&h=600&fit=crop&auto=format&q=80" alt="Modern two-story home with stone facade" width="800" height="600" loading="lazy" decoding="async" itemprop="image">
               <span class="badge badge--sale property__badge">For Sale</span>
             </div>
             <div class="property__body">
@@ -333,9 +333,9 @@
             </div>
           </article>
 
-          <article class="property" itemscope itemtype="https://schema.org/Residence">
+          <article class="property" data-reveal itemscope itemtype="https://schema.org/Residence">
             <div class="property__media">
-              <img src="https://picsum.photos/800/600?random=2" alt="Craftsman bungalow with wraparound porch" width="800" height="600" loading="lazy" decoding="async" itemprop="image">
+              <img src="https://images.unsplash.com/photo-1518780664697-55e3ad937233?w=800&h=600&fit=crop&auto=format&q=80" alt="Craftsman bungalow with wraparound porch" width="800" height="600" loading="lazy" decoding="async" itemprop="image">
               <span class="badge badge--pending property__badge">Pending</span>
             </div>
             <div class="property__body">
@@ -349,9 +349,9 @@
             </div>
           </article>
 
-          <article class="property" itemscope itemtype="https://schema.org/Residence">
+          <article class="property" data-reveal itemscope itemtype="https://schema.org/Residence">
             <div class="property__media">
-              <img src="https://picsum.photos/800/600?random=3" alt="Park City mountain chalet with timber accents" width="800" height="600" loading="lazy" decoding="async" itemprop="image">
+              <img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?w=800&h=600&fit=crop&auto=format&q=80" alt="Park City mountain chalet with timber accents" width="800" height="600" loading="lazy" decoding="async" itemprop="image">
               <span class="badge badge--sale property__badge">For Sale</span>
             </div>
             <div class="property__body">
@@ -365,9 +365,9 @@
             </div>
           </article>
 
-          <article class="property" itemscope itemtype="https://schema.org/Residence">
+          <article class="property" data-reveal itemscope itemtype="https://schema.org/Residence">
             <div class="property__media">
-              <img src="https://picsum.photos/800/600?random=4" alt="Contemporary townhome in Sugar House" width="800" height="600" loading="lazy" decoding="async" itemprop="image">
+              <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800&h=600&fit=crop&auto=format&q=80" alt="Contemporary townhome in Sugar House" width="800" height="600" loading="lazy" decoding="async" itemprop="image">
               <span class="badge badge--sold property__badge">Sold</span>
             </div>
             <div class="property__body">
@@ -381,9 +381,9 @@
             </div>
           </article>
 
-          <article class="property" itemscope itemtype="https://schema.org/Residence">
+          <article class="property" data-reveal itemscope itemtype="https://schema.org/Residence">
             <div class="property__media">
-              <img src="https://picsum.photos/800/600?random=5" alt="Ranch-style home with mountain view" width="800" height="600" loading="lazy" decoding="async" itemprop="image">
+              <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=800&h=600&fit=crop&auto=format&q=80" alt="Ranch-style home with mountain view" width="800" height="600" loading="lazy" decoding="async" itemprop="image">
               <span class="badge badge--sale property__badge">For Sale</span>
             </div>
             <div class="property__body">
@@ -397,9 +397,9 @@
             </div>
           </article>
 
-          <article class="property" itemscope itemtype="https://schema.org/Residence">
+          <article class="property" data-reveal itemscope itemtype="https://schema.org/Residence">
             <div class="property__media">
-              <img src="https://picsum.photos/800/600?random=6" alt="New construction home in Draper" width="800" height="600" loading="lazy" decoding="async" itemprop="image">
+              <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&h=600&fit=crop&auto=format&q=80" alt="New construction home in Draper" width="800" height="600" loading="lazy" decoding="async" itemprop="image">
               <span class="badge badge--sale property__badge">For Sale</span>
             </div>
             <div class="property__body">
@@ -419,28 +419,28 @@
     <!-- ═══════════════════════ AREAS SERVED ═══════════════════════ -->
     <section class="section section--tight areas" id="areas" style="background-color: var(--color-neutral-100);">
       <div class="container">
-        <div class="section-header">
+        <div class="section-header" data-reveal>
           <span class="section-eyebrow">Areas served</span>
           <h2 class="section-title">Communities I know inside out</h2>
         </div>
         <ul class="areas__list">
-          <li><a class="area" href="#contact">
+          <li data-reveal><a class="area" href="#contact">
             <span class="area__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><path d="M12 22s8-7 8-13a8 8 0 10-16 0c0 6 8 13 8 13z" stroke-width="2"/><circle cx="12" cy="9" r="3" stroke-width="2"/></svg></span>
             <span class="area__name">Salt Lake City</span>
           </a></li>
-          <li><a class="area" href="#contact">
+          <li data-reveal><a class="area" href="#contact">
             <span class="area__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><path d="M12 22s8-7 8-13a8 8 0 10-16 0c0 6 8 13 8 13z" stroke-width="2"/><circle cx="12" cy="9" r="3" stroke-width="2"/></svg></span>
             <span class="area__name">Park City</span>
           </a></li>
-          <li><a class="area" href="#contact">
+          <li data-reveal><a class="area" href="#contact">
             <span class="area__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><path d="M12 22s8-7 8-13a8 8 0 10-16 0c0 6 8 13 8 13z" stroke-width="2"/><circle cx="12" cy="9" r="3" stroke-width="2"/></svg></span>
             <span class="area__name">Sandy</span>
           </a></li>
-          <li><a class="area" href="#contact">
+          <li data-reveal><a class="area" href="#contact">
             <span class="area__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><path d="M12 22s8-7 8-13a8 8 0 10-16 0c0 6 8 13 8 13z" stroke-width="2"/><circle cx="12" cy="9" r="3" stroke-width="2"/></svg></span>
             <span class="area__name">Draper</span>
           </a></li>
-          <li><a class="area" href="#contact">
+          <li data-reveal><a class="area" href="#contact">
             <span class="area__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><path d="M12 22s8-7 8-13a8 8 0 10-16 0c0 6 8 13 8 13z" stroke-width="2"/><circle cx="12" cy="9" r="3" stroke-width="2"/></svg></span>
             <span class="area__name">Cottonwood Heights</span>
           </a></li>
@@ -451,7 +451,7 @@
     <!-- ═══════════════════════ TESTIMONIALS ═══════════════════════ -->
     <section class="section testimonials" id="testimonials">
       <div class="container">
-        <div class="section-header">
+        <div class="section-header" data-reveal>
           <span class="section-eyebrow">What clients say</span>
           <h2 class="section-title">Trusted by 250+ Utah families</h2>
         </div>
@@ -460,7 +460,7 @@
         <!-- ║  TESTIMONIALS — EDIT EACH QUOTE            ║ -->
         <!-- ╚════════════════════════════════════════════╝ -->
         <div class="grid-3">
-          <figure class="testimonial">
+          <figure class="testimonial" data-reveal>
             <div class="stars" aria-label="5 out of 5 stars">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 7h7l-5.5 4 2 7-6.5-4.5L5.5 20l2-7L2 9h7z"/></svg>
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 7h7l-5.5 4 2 7-6.5-4.5L5.5 20l2-7L2 9h7z"/></svg>
@@ -470,7 +470,7 @@
             </div>
             <blockquote class="testimonial__quote">Jane spotted issues on our inspection report two other agents glossed over — saved us $18k in repairs. She's a straight shooter and I'd hire her again in a heartbeat.</blockquote>
             <figcaption class="testimonial__author">
-              <img class="testimonial__avatar" src="https://i.pravatar.cc/96?img=32" alt="Marcus R." width="48" height="48" loading="lazy" decoding="async">
+              <img class="testimonial__avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=96&h=96&fit=crop&auto=format&q=80" alt="Marcus R." width="48" height="48" loading="lazy" decoding="async">
               <div>
                 <div class="testimonial__name">Marcus R.</div>
                 <div class="testimonial__location">Salt Lake City, UT</div>
@@ -478,7 +478,7 @@
             </figcaption>
           </figure>
 
-          <figure class="testimonial">
+          <figure class="testimonial" data-reveal>
             <div class="stars" aria-label="5 out of 5 stars">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 7h7l-5.5 4 2 7-6.5-4.5L5.5 20l2-7L2 9h7z"/></svg>
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 7h7l-5.5 4 2 7-6.5-4.5L5.5 20l2-7L2 9h7z"/></svg>
@@ -488,7 +488,7 @@
             </div>
             <blockquote class="testimonial__quote">We relocated from Chicago sight-unseen. Jane filmed three neighborhoods for us on a Saturday and had a shortlist narrowed down before our flight landed.</blockquote>
             <figcaption class="testimonial__author">
-              <img class="testimonial__avatar" src="https://i.pravatar.cc/96?img=45" alt="Priya &amp; Dev M." width="48" height="48" loading="lazy" decoding="async">
+              <img class="testimonial__avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=96&h=96&fit=crop&auto=format&q=80" alt="Priya &amp; Dev M." width="48" height="48" loading="lazy" decoding="async">
               <div>
                 <div class="testimonial__name">Priya &amp; Dev M.</div>
                 <div class="testimonial__location">Park City, UT</div>
@@ -496,7 +496,7 @@
             </figcaption>
           </figure>
 
-          <figure class="testimonial">
+          <figure class="testimonial" data-reveal>
             <div class="stars" aria-label="5 out of 5 stars">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 7h7l-5.5 4 2 7-6.5-4.5L5.5 20l2-7L2 9h7z"/></svg>
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 7h7l-5.5 4 2 7-6.5-4.5L5.5 20l2-7L2 9h7z"/></svg>
@@ -506,7 +506,7 @@
             </div>
             <blockquote class="testimonial__quote">Sold our family home in 11 days, over asking. Her staging advice and pricing call were exactly right — no drama, no games.</blockquote>
             <figcaption class="testimonial__author">
-              <img class="testimonial__avatar" src="https://i.pravatar.cc/96?img=26" alt="Linda H." width="48" height="48" loading="lazy" decoding="async">
+              <img class="testimonial__avatar" src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=96&h=96&fit=crop&auto=format&q=80" alt="Linda H." width="48" height="48" loading="lazy" decoding="async">
               <div>
                 <div class="testimonial__name">Linda H.</div>
                 <div class="testimonial__location">Sandy, UT</div>
@@ -519,7 +519,7 @@
 
     <!-- ═══════════════════════ CTA BAND ═══════════════════════ -->
     <section class="cta-band">
-      <div class="container">
+      <div class="container" data-reveal>
         <h2 class="cta-band__title">Ready to find your dream home?</h2>
         <p class="cta-band__subtitle">A 20-minute call is all it takes to map out your options — no pressure, no pitch.</p>
         <a class="btn btn--accent" href="#contact">Schedule Consultation</a>
@@ -536,6 +536,7 @@
           <!-- ║  Replace YOUR_WEB3FORMS_KEY below          ║ -->
           <!-- ╚════════════════════════════════════════════╝ -->
           <form class="contact__form form"
+                data-reveal="left"
                 data-contact-form
                 data-web3forms-key="YOUR_WEB3FORMS_KEY"
                 data-msg-loading="Sending..."
@@ -587,7 +588,7 @@
             <p class="form-status" role="status" aria-live="polite" data-form-status></p>
           </form>
 
-          <aside class="contact__info">
+          <aside class="contact__info" data-reveal="right" style="--reveal-delay:1">
             <div>
               <h3 class="contact__info-title">Get in touch</h3>
               <p class="contact__info-desc">Prefer to skip the form? Call, text, or email directly — I usually reply within a few hours on weekdays.</p>

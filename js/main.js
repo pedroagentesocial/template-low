@@ -71,11 +71,41 @@ function initYear() {
   if (el) el.textContent = String(new Date().getFullYear());
 }
 
+/* ─────────── Scroll reveal ───────────
+   Elements with [data-reveal] fade + slide into view the first
+   time they enter the viewport. Stagger children by setting
+   --reveal-delay (0, 1, 2…) inline or via CSS.
+   Respects prefers-reduced-motion (handled in CSS). */
+function initReveal() {
+  const els = document.querySelectorAll("[data-reveal]");
+  if (!els.length) return;
+
+  if (!("IntersectionObserver" in window)) {
+    els.forEach((el) => el.classList.add("is-visible"));
+    return;
+  }
+
+  const io = new IntersectionObserver(
+    (entries) => {
+      for (const entry of entries) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          io.unobserve(entry.target);
+        }
+      }
+    },
+    { threshold: 0.12, rootMargin: "0px 0px -60px 0px" }
+  );
+
+  els.forEach((el) => io.observe(el));
+}
+
 /* ─────────── Boot ─────────── */
 function boot() {
   initMenu();
   initSmoothScroll();
   initYear();
+  initReveal();
   initContactForm();
 }
 
