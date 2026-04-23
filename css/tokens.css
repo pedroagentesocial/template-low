@@ -1,0 +1,123 @@
+/* ╔══════════════════════════════════════════════════════════════╗ */
+/* ║  DESIGN TOKENS — EDIT THIS FILE TO REBRAND THE WHOLE SITE    ║ */
+/* ║  Colors · Typography · Spacing · Layout · Radius · Shadows   ║ */
+/* ╚══════════════════════════════════════════════════════════════╝ */
+
+:root {
+  /* ──────────────────────────────────────────────────────────── */
+  /*  COLORS — brand palette                                      */
+  /* ──────────────────────────────────────────────────────────── */
+  --color-primary:        #0F3D3E;
+  --color-primary-dark:   #082424;
+  --color-primary-light:  #1A6567;
+  --color-accent:         #C9A449;
+  --color-accent-dark:    #A88836;
+
+  /* Neutral scale */
+  --color-neutral-50:   #FAFAF9;
+  --color-neutral-100:  #F4F4F3;
+  --color-neutral-200:  #E7E5E4;
+  --color-neutral-300:  #D6D3D1;
+  --color-neutral-400:  #A8A29E;
+  --color-neutral-500:  #78716C;
+  --color-neutral-600:  #57534E;
+  --color-neutral-700:  #44403C;
+  --color-neutral-800:  #292524;
+  --color-neutral-900:  #1C1917;
+  --color-neutral-950:  #0C0A09;
+
+  /* Semantic aliases */
+  --color-bg:          var(--color-neutral-50);
+  --color-surface:     #FFFFFF;
+  --color-text:        var(--color-neutral-900);
+  --color-text-muted:  var(--color-neutral-600);
+  --color-border:      var(--color-neutral-200);
+  --color-success:     #16A34A;
+  --color-error:       #DC2626;
+
+  /* ──────────────────────────────────────────────────────────── */
+  /*  TYPOGRAPHY                                                   */
+  /* ──────────────────────────────────────────────────────────── */
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-body:    "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  --fs-xs:    0.75rem;   /* 12px */
+  --fs-sm:    0.875rem;  /* 14px */
+  --fs-base:  1rem;      /* 16px */
+  --fs-lg:    1.125rem;  /* 18px */
+  --fs-xl:    1.25rem;   /* 20px */
+  --fs-2xl:   1.5rem;    /* 24px */
+  --fs-3xl:   2rem;      /* 32px */
+  --fs-4xl:   2.5rem;    /* 40px */
+  --fs-5xl:   3.5rem;    /* 56px */
+  --fs-6xl:   4.5rem;    /* 72px */
+
+  --lh-tight:  1.1;
+  --lh-snug:   1.25;
+  --lh-normal: 1.5;
+  --lh-loose:  1.75;
+
+  --fw-normal:   400;
+  --fw-medium:   500;
+  --fw-semibold: 600;
+  --fw-bold:     700;
+
+  --tracking-tight:  -0.02em;
+  --tracking-normal: 0;
+  --tracking-wide:   0.05em;
+
+  /* ──────────────────────────────────────────────────────────── */
+  /*  SPACING (4px base scale)                                     */
+  /* ──────────────────────────────────────────────────────────── */
+  --space-1:   0.25rem;  /*  4px */
+  --space-2:   0.5rem;   /*  8px */
+  --space-3:   0.75rem;  /* 12px */
+  --space-4:   1rem;     /* 16px */
+  --space-6:   1.5rem;   /* 24px */
+  --space-8:   2rem;     /* 32px */
+  --space-12:  3rem;     /* 48px */
+  --space-16:  4rem;     /* 64px */
+  --space-20:  5rem;     /* 80px */
+  --space-24:  6rem;     /* 96px */
+  --space-32:  8rem;     /* 128px */
+
+  /* ──────────────────────────────────────────────────────────── */
+  /*  LAYOUT                                                       */
+  /* ──────────────────────────────────────────────────────────── */
+  --container-max:       1200px;
+  --container-padding:   var(--space-6);
+  --section-padding-y:   var(--space-24);
+  --header-height:       72px;
+
+  /* ──────────────────────────────────────────────────────────── */
+  /*  RADIUS                                                       */
+  /* ──────────────────────────────────────────────────────────── */
+  --radius-sm:   0.25rem;
+  --radius-md:   0.5rem;
+  --radius-lg:   1rem;
+  --radius-xl:   1.5rem;
+  --radius-full: 9999px;
+
+  /* ──────────────────────────────────────────────────────────── */
+  /*  SHADOWS                                                      */
+  /* ──────────────────────────────────────────────────────────── */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.12);
+  --shadow-xl: 0 24px 48px rgba(0, 0, 0, 0.16);
+
+  /* ──────────────────────────────────────────────────────────── */
+  /*  TRANSITIONS                                                  */
+  /* ──────────────────────────────────────────────────────────── */
+  --transition-fast: 150ms ease;
+  --transition-base: 250ms ease;
+  --transition-slow: 400ms ease;
+
+  /* ──────────────────────────────────────────────────────────── */
+  /*  Z-INDEX                                                      */
+  /* ──────────────────────────────────────────────────────────── */
+  --z-header:   50;
+  --z-menu:     60;
+  --z-overlay:  70;
+  --z-modal:    80;
+}
